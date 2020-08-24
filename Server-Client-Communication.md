@@ -1,4 +1,4 @@
-## The Protocol 
+# The Protocol 
 
 TCP is used exclusively for the actual internet protocol. This section is not about TCP but instead how data sent between client / server is structured. 
 
@@ -16,7 +16,7 @@ All data must be wrapped within the above structure or else it will be ignored b
 Packet contents are processed from top to bottom. Each child of the root node `<iplanet>` must be one of the node types listed on this wiki page. If a node is found that is unrecognized, it will be ignored.
 
 
-## Commands 
+## Command 
 [_list of commands_](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List) 
 
 Commands are used to relay user interactions from clients to the server or for the server to instruct the client to do something. 
