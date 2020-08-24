@@ -1,0 +1,45 @@
+## The Protocol 
+
+TCP is used exclusively for the actual internet protocol. This section is not about TCP but instead how data sent between client / server is structured. 
+
+Communication is done entirely using XML structures. I will refer to a singular XML structure sent between the client and server as a XML packet. 
+Each XML packet is structured as shown below : 
+
+    <iplanet from = " ~ UUID of the sender ~ " to = " ~ UUID of the reciever ~ " >
+        ~ packet contents go here ~
+    </iplanet>
+
+If a XML packet is received but the `<iplanet>::to` attribute is not the [UUID](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/UUID) of the actual receiver, the packet will be discarded. 
+
+All data must be wrapped within the above structure or else it will be ignored by the receiver. 
+
+
+## Commands 
+[_list of commands_](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List) 
+
+Commands are used to relay user interactions from clients to the server or for the server to instruct the client to do something. 
+
+Commands are structured as follows : 
+
+    <command cmd = " ~ name of the command to call ~ " >
+      <arg> ~ arg 0 value ~ </arg>
+      <arg> ~ arg 1 value ~ </arg>
+      ...
+    </command> 
+
+
+The number and required contents of `<arg>` nodes depends on the command being called. Consult the command's documentation for how many `<arg>` nodes to send. `<arg>` node contents are checked for validity (ie. that the text is a number) before being used. Bad inputs will result in a error XML packet returned to sender. See the `<message>` section lower on the page. (TODO: LINK)
+
+Below is an example of a packet containing a simple command : 
+
+    <iplanet from = "b251baf-1cca-a2-510bfd21" to = "11ae-172a-a1b2-2aa1bd21" >
+      <command cmd = "SEND_CHAT_MESSAGE" >
+        <arg>howdy</arg>
+      </command> 
+    </iplanet>
+
+
+
+## Message 
+
+`<message>` nodes are used for informing the client / server.
