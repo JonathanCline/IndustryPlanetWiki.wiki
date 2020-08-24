@@ -1,6 +1,6 @@
 ## Commands : 
 
-### JOIN_GAME 
+### JOIN_GAME
 
 #### Syntax 
 ```XML
