@@ -21,7 +21,7 @@
 
 ### GET_COMPANY
 
-Requests company display information from the server.
+Requests company information from the server.
 
 ```XML
 <command cmd = "GET_COMPANY" >
@@ -44,7 +44,7 @@ Requests company display information from the server.
 
 ### GET_BUILDING
 
-Requests building display information from the server.
+Requests building information from the server.
 
 ```XML
 <command cmd = "GET_BUILDING" >
@@ -67,7 +67,7 @@ Requests building display information from the server.
 
 ### GET_MACHINE
 
-Requests machine display information from the server.
+Requests machine information from the server.
 
 ```XML
 <command cmd = "GET_MACHINE" >
