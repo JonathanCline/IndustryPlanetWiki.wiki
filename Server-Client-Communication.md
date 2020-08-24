@@ -5,9 +5,11 @@ TCP is used exclusively for the actual internet protocol. This section is not ab
 Communication is done entirely using XML structures. I will refer to a singular XML structure sent between the client and server as a XML packet. 
 Each XML packet is structured as shown below : 
 
-    <iplanet from = " ~ UUID of the sender ~ " to = " ~ UUID of the reciever ~ " >
-        ~ packet contents go here ~
-    </iplanet>
+```XML
+<iplanet from = " ~ UUID of the sender ~ " to = " ~ UUID of the reciever ~ " >
+  ~ packet contents go here ~
+</iplanet>
+```
 
 If a XML packet is received but the `<iplanet>::to` attribute is not the [UUID](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/UUID) of the actual receiver, the packet will be discarded. 
 
@@ -23,23 +25,25 @@ Commands are used to relay user interactions from clients to the server or for t
 
 Commands are structured as follows : 
 
-    <command cmd = " ~ name of the command to call ~ " >
-      <arg> ~ arg 0 value ~ </arg>
-      <arg> ~ arg 1 value ~ </arg>
-      ...
-    </command> 
-
+```XML
+<command cmd = " ~ name of the command to call ~ " >
+  <arg> ~ arg 0 value ~ </arg>
+  <arg> ~ arg 1 value ~ </arg>
+  ...
+</command> 
+```
 
 The number and required contents of `<arg>` nodes depends on the command being called. Consult the command's documentation for how many `<arg>` nodes to send. `<arg>` node contents are checked for validity (ie. that the text is a number) before being used. Bad inputs will result in a error XML packet returned to sender. See the `<message>` section lower on the page. (TODO: LINK)
 
 Below is an example of a packet containing a simple command : 
 
-    <iplanet from = "b251baf-1cca-a2-510bfd21" to = "11ae-172a-a1b2-2aa1bd21" >
-      <command cmd = "SEND_CHAT_MESSAGE" >
-        <arg>howdy</arg>
-      </command> 
-    </iplanet>
-
+```XML
+<iplanet from = "b251baf-1cca-a2-510bfd21" to = "11ae-172a-a1b2-2aa1bd21" >
+  <command cmd = "SEND_CHAT_MESSAGE" >
+    <arg>howdy</arg>
+  </command> 
+</iplanet>
+```
 
 
 ## Message 
@@ -54,11 +58,11 @@ Below is an example of a packet containing a simple command :
 
 
 Below is what a message node looks like : 
-
-    <message type = " ~ [DEBUG|NOTICE|ERROR] ~ ">
-      ~ message contents ~
-    </message>
-
+```XML
+<message type = " ~ [DEBUG|NOTICE|ERROR] ~ ">
+  ~ message contents ~
+</message>
+```
 
 
 ## Data 
@@ -69,28 +73,29 @@ Here is a sample communication between a client and server :
 
 
 Client -> Server
-
-    <iplanet from = "b251baf-1cca-a2-510bfd21" to = "11ae-172a-a1b2-2aa1bd21" >
-      <command cmd = "FETCH_OBJECT" >
-        <arg>building</arg>
-        <arg>12</arg>
-      </command> 
-    </iplanet>
+```XML
+<iplanet from = "b251baf-1cca-a2-510bfd21" to = "11ae-172a-a1b2-2aa1bd21" >
+  <command cmd = "FETCH_OBJECT" >
+    <arg>building</arg>
+    <arg>12</arg>
+  </command> 
+</iplanet>
+```
 
 Server -> Client
-
-    <iplanet from = "11ae-172a-a1b2-2aa1bd21" to = "b251baf-1cca-a2-510bfd21">
-      <data>
-        <building>
-          <id>12</id>
-          <def>6125</def>
-          <owner>b251baf-1cca-a2-510bfd21</owner>
-          <machines />
-          <layout />
-        </building>
-      </data>
-    </iplanet>
-
+```XML
+<iplanet from = "11ae-172a-a1b2-2aa1bd21" to = "b251baf-1cca-a2-510bfd21">
+  <data>
+    <building>
+      <id>12</id>
+      <def>6125</def>
+      <owner>b251baf-1cca-a2-510bfd21</owner>
+      <machines />
+      <layout />
+    </building>
+  </data>
+</iplanet>
+```
 
 
 
