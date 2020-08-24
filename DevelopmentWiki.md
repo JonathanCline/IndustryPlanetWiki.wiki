@@ -1,1 +1,1 @@
-s
+[Game XML Structures](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/GameInterfaceXMLStructures)
