@@ -4,9 +4,10 @@
 
 ## Commands : 
 
-[`COMPANY_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_get)
-[`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_new)
-[`COMPANY_RENAME`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_rename)
+* [`COMPANY_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_get) 
+* [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_new) 
+* [`COMPANY_RENAME`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_rename) 
+
 
 ***
 
