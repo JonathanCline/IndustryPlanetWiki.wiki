@@ -9,7 +9,13 @@
 ```
 
 #### On Success 
+If the player already has a company created : 
+
 [`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) data
+
+Otherwise : 
+
+**WIP**
 
 #### On Failure
 ```XML
@@ -21,12 +27,57 @@
 
 ***
 
-### GET_COMPANY
+### COMPANY_NEW
+
+```XML
+<command cmd = "COMPANY_NEW" >
+  <name> ~ name of the company to create ~ </name>
+</command>
+```
+
+#### On Success
+
+[obj_company](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) `<data>` node.
+
+
+#### On Failure
+```XML
+<data>
+  <bad_command>COMPANY_NEW</bad_command>
+</data>
+```
+
+***
+
+### COMPANY_RENAME 
+
+```XML
+<command cmd = "COMPANY_RENAME" >
+  <name> ~ new name ~ </name>
+</command>
+```
+
+#### On Success
+
+[obj_company](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) `<data>` node.
+
+
+#### On Failure
+```XML
+<data>
+  <bad_command>COMPANY_RENAME</bad_command>
+</data>
+```
+
+
+***
+
+### COMPANY_GET
 
 Requests company information from the server.
 
 ```XML
-<command cmd = "GET_COMPANY" >
+<command cmd = "COMPANY_GET" >
   <arg> ~ company ID ~ </arg>
 </command>
 ```
@@ -37,7 +88,7 @@ Requests company information from the server.
 #### On Failure
 ```XML
 <data>
-  <bad_command>GET_COMPANY</bad_command>
+  <bad_command>COMPANY_GET</bad_command>
 </data>
 ```
 
