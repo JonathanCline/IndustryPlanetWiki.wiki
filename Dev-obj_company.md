@@ -1,28 +1,5 @@
 [_Gameplay Wiki Main Article_](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/GameWiki-Company)
 
-***
-## Company Specific `<command>` Types
-
-#### Make New Company 
-
-```XML
-<command cmd = "COMPANY_NEW" >
-  <name> ~ name of the company to create ~ </name>
-</command>
-```
-
-Returns `obj_company` `<data>` node on success. If the player already has a company made then the old company will be transferred to an AI player. 
-
-
-#### Rename Company 
-
-```XML
-<command cmd = "COMPANY_RENAME" >
-  <name> ~ new name ~ </name>
-</command>
-```
-
-
 
 ***
 
