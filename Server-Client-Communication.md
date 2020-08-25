@@ -67,7 +67,7 @@ Below is what a message node looks like :
 
 ## Data 
 
-`<data>` nodes are for holding data structures. These nodes are commonly used for returning data from a previous `<command>` node. How `<data>` nodes are internally structured is highly variable and dependent on the data being sent. Documentation for data node contents can be found on the wiki pages for the specific data type. The example below uses the data type [`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Code-obj-building).
+`<data>` nodes are for holding data structures. These nodes are commonly used for returning data from a previous `<command>` node. How `<data>` nodes are internally structured is highly variable and dependent on the data being sent. Documentation for data node contents can be found on the wiki pages for the specific data type. The example below uses the data type [`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building).
 
 Here is a sample communication between a client and server : 
 
