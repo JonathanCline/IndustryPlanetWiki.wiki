@@ -1,5 +1,7 @@
 ## Commands : 
 
+*** 
+
 ### JOIN_GAME
 
 ```XML
