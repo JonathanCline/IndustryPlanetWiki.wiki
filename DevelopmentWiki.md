@@ -2,4 +2,4 @@
 
 [Game XML Structures](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/GameInterfaceXMLStructures)
 
-[Object Tracking](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-Object-Tracking)
+[Game Objects](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-Game-Objects)
