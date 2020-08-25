@@ -21,6 +21,6 @@ Client -> Server:
     </command>
 
 Server -> Client: 
-[_see building page_](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/GameInterfaceBuilding) 
+[_see building page_](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) 
 
 
