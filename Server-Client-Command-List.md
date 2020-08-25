@@ -9,7 +9,7 @@
 ```
 
 #### On Success 
-[`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/CodeDev_obj_company) data
+[`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) data
 
 #### On Failure
 ```XML
@@ -32,7 +32,7 @@ Requests company information from the server.
 ```
 
 #### On Success 
-[`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/CodeDev_obj_company) data 
+[`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) data 
 
 #### On Failure
 ```XML
@@ -55,7 +55,7 @@ Requests building information from the server.
 ```
 
 #### On Success 
-[`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/CodeDev_obj_building) data 
+[`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
 
 #### On Failure
 ```XML
@@ -79,7 +79,7 @@ Requests machine information from the server.
 ```
 
 #### On Success 
-[`obj_machine`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/CodeDev_obj_machine) data 
+[`obj_machine`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_machine) data 
 
 #### On Failure
 ```XML
