@@ -78,9 +78,11 @@ Requests company information from the server.
 
 ```XML
 <command cmd = "COMPANY_GET" >
+  <arg> ~ [ "" | "DEEP" | "COMPLETE" ] 
   <arg> ~ company ID ~ </arg>
 </command>
 ```
+_see [get command](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Command-Get)_
 
 #### On Success 
 [`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) data 
