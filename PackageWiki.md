@@ -15,6 +15,9 @@
 
 Packages are the content delivery system for Industry Planet. All game content definitions are made and imported into the game through packages. Packages are "compiled" into a single `.xml` file before they can be loaded into the game. The system is designed to be simple to use so that ANYONE can create new content for Industry Planet and so that new official content can be added at a more reasonable pace. 
 
+Although not yet active, packages can be uploaded to and downloaded from the official game website. If your client implements a package manager (the official client does), then packages can be downloaded from within the game as well. 
+
+Packages are referred to using an assigned UUID. Although I've taken a very laid-back approach to piracy, packages are implemented in such a way that users pirating Industry Planet will not be able to make or use them. The UUID is assigned by the official package web server when the package is officially published. A file hash is generated as well. When a package is loaded into the game, a hash is made and checked against the hash stored by the official package server. This, alongside the singular and well-defined "compiled" package file, should help to prevent users from downloaded malicious files.
 
 *** 
 
