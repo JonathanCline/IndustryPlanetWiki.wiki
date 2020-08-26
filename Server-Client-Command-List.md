@@ -78,7 +78,7 @@ Requests company information from the server.
 
 ```XML
 <command cmd = "COMPANY_GET" >
-  <arg> ~ [ "" | "DEEP" | "COMPLETE" ] 
+  <arg> ~ [ "" | "DEEP" | "RECURSIVE" ] 
   <arg> ~ company ID ~ </arg>
 </command>
 ```
