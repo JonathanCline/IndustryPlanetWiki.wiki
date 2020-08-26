@@ -1,8 +1,8 @@
-## Commands : 
+# Commands : 
 
 *** 
 
-### JOIN_GAME
+## JOIN_GAME
 
 ```XML
 <command cmd = "JOIN_GAME"/>
@@ -27,7 +27,7 @@ Otherwise :
 
 ***
 
-### COMPANY_NEW
+## COMPANY_NEW
 
 ```XML
 <command cmd = "COMPANY_NEW" >
@@ -49,7 +49,7 @@ Otherwise :
 
 ***
 
-### COMPANY_RENAME 
+## COMPANY_RENAME 
 
 ```XML
 <command cmd = "COMPANY_RENAME" >
@@ -72,7 +72,7 @@ Otherwise :
 
 ***
 
-### COMPANY_GET
+## COMPANY_GET
 
 Requests company information from the server.
 
@@ -97,7 +97,7 @@ _see [get command](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Comm
 
 ***
 
-### GET_BUILDING
+## GET_BUILDING
 
 Requests building information from the server.
 
@@ -120,7 +120,7 @@ Requests building information from the server.
 
 ***
 
-### GET_MACHINE
+## GET_MACHINE
 
 Requests machine information from the server.
 
