@@ -7,7 +7,7 @@ _see [`building_def`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/P
 *** 
 
 
-## Data Struct 
+## Partial Data Struct 
 
 ```XML
 <data>
@@ -27,4 +27,9 @@ _see [`building_def`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/P
 </data>
 ```
 
-The `<machines>` node will contain a variable number of `<machine>` nodes. 
+The `<machines>` node will contain a variable number of `<machine>` nodes.  
+
+When calling a deep/recursive GET command, the `<machine>` nodes will hold the complete [obj_machine](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_machine) data struct. 
+
+***
+
