@@ -9,6 +9,7 @@ see main article : [Material Properties](https://github.com/JonathanCline/Indust
 * [brittleness](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Brittleness)
 * [capacitance](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Capacitance)
 * [conductivity](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Conductivity)
+* [creep](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Creep)
 * [dielectric_strength](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Dielectric-Strength)
 * [ductility](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Ductility)
 * [durability](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Durability)
