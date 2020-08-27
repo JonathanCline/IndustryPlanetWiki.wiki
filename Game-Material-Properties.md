@@ -20,35 +20,51 @@
 
 The boiling point of the item. Composite items may use this as a maximum operating temperature value. Temperature is internally stored in Kelvins.
 
+Range : [0, 65535]
+
+
 ***
 ## Brittleness
 
 How brittle an item is. Brittle things break by "snapping" apart rather than bending and deforming.
+
+Range : [0, 255]
+
 
 ***
 ## Capacitance
 
 A measure of how much energy is stored in the item for a given voltage.
 
+Range : [0, 255]
+
 ***
 ## Conductivity
 
 How easily electric current AND heat can pass through the item. Insulators have low conductivity.
+
+Range : [0, 255]
 
 ***
 ## Creep
 
 How quickly an item looses durability when under mechanical stress. 
 
+Range : [0, 255]
+
 ***
 ## Dielectric Strength
 
 How much voltage an item can withstand before failing. Items with low conductivity and high dialectic strength make excellent high voltage wire insulation as they will be unlikely to fail.
 
+Range : [0, 255]
+
 ***
 ## Ductility
 
 Ability to deform under tensile strength. This is used to determine how much an item can be stretched before it fails.
+
+Range : [0, 255]
 
 
 ***
@@ -56,35 +72,43 @@ Ability to deform under tensile strength. This is used to determine how much an 
 
 The temperature at which an item goes from liquid to solid. Composite items may use this as a minimum operating temperature value. Temperature is internally stored in Kelvins.
 
+Range : [0, 65535]
+
 
 ***
 ## Malleability
 
 Ability to deform under compressive strength. This is used to determine how much an item can be compressed before it fails.
 
+Range : [0, 255]
 
 ***
 ## Quality
 
 An abstract measurement of the overall quality of an item. Higher quality items make higher quality machines which can then make higher quality items. How an item measures its quality is  
 
+Range : [0, 255]
 
 ***
 ## Specific Heat Capacity
 
 How much thermal energy in joules the item requires to be heated by one degree kelvin. 
 
+Range : [0, 65535]
+
 ***
 ## Surface Roughness
 
 How smooth an item is on its surface. Low surface roughness means very smooth.
 
+Range : [0, 255]
 
 ***
 ## Toughness
 
 Ability to absorb energy and plastically deform without fracturing. 
 
+Range : [0, 255]
 
 
 
