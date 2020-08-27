@@ -12,13 +12,13 @@
 * [malleability](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Malleability)
 * [quality](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Quality)
 * [specific_heat_capacity](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Specific-Heat-Capacity)
+* [surface_roughness](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Surface-Roughness)
 * [toughness](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Toughness)
-* [viscosity](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Material-Properties#Viscosity)
 
 *** 
 ## Boiling Point
 
-The boiling point of the item. 
+The boiling point of the item. Composite items may use this as a maximum operating temperature value. Temperature is internally stored in Kelvins.
 
 ***
 ## Brittleness
@@ -48,31 +48,44 @@ How much voltage an item can withstand before failing. Items with low conductivi
 ***
 ## Ductility
 
-A rough analog to tensile strength. This is used to determine how much an item can be "stretched" before it fails.
-
+Ability to deform under tensile strength. This is used to determine how much an item can be stretched before it fails.
 
 
 ***
 ## Freezing Point
 
+The temperature at which an item goes from liquid to solid. Composite items may use this as a minimum operating temperature value. Temperature is internally stored in Kelvins.
+
 
 ***
 ## Malleability
+
+Ability to deform under compressive strength. This is used to determine how much an item can be compressed before it fails.
 
 
 ***
 ## Quality
 
+An abstract measurement of the overall quality of an item. Higher quality items make higher quality machines which can then make higher quality items. How an item measures its quality is  
+
 
 ***
 ## Specific Heat Capacity
+
+How much thermal energy in joules the item requires to be heated by one degree kelvin. 
+
+***
+## Surface Roughness
+
+How smooth an item is on its surface. Low surface roughness means very smooth.
 
 
 ***
 ## Toughness
 
-***
-## Viscosity
+Ability to absorb energy and plastically deform without fracturing. 
+
+
 
 
 
