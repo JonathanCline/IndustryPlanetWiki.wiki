@@ -5,3 +5,9 @@
 [Game Objects](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-Game-Objects)
 
 [Command List](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List)
+
+*** 
+
+# Writing Add-ons 
+
+Due to how I am designing the code, it should be possible to write a custom client for the game.
