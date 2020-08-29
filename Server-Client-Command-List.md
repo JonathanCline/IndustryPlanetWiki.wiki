@@ -31,7 +31,7 @@ Otherwise :
 
 ```XML
 <command cmd = "COMPANY_NEW" >
-  <name> ~ name of the company to create ~ </name>
+  <arg> ~ name of the company to create ~ </arg>
 </command>
 ```
 
