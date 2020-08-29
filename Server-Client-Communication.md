@@ -18,6 +18,8 @@ All data must be wrapped within the above structure or else it will be ignored b
 Packet contents are processed from top to bottom. Each child of the root node `<iplanet>` must be one of the node types listed on this wiki page. If a node is found that is unrecognized, it will be ignored.
 
 
+
+
 ## Command 
 [_list of commands_](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List) 
 
