@@ -1,13 +1,35 @@
 # TOC 
 
+### General 
+* [Command Protocol](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#Command-Protocol) 
+
+### Commands 
+* [COMPANY_NEW](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
+
 ### Debug Commands 
 * [DBG_BUILDING_NEW](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
 
 ***
 
-# Commands : 
+# Command Protocol : 
 
-*** 
+Commands that are successfully processed will return a data structure or some other piece of information to show that the command was successfully processed. 
+
+If a command fails or is malformed then a `<bad_command>` `<data>` node will be returned. Here is the layout for this structure. 
+
+```XML
+<data>
+  <bad_command>
+    <command> ~ the cmd attribute value for the failed command ~ </command>
+    <error> ~ a short string with the error that occured, usually "BAD_COMMAND" or "BAD_ARGUEMENT" ~ </error>
+    <description> ~ a short description of why the command failed ~ </description>
+  </bad_command>
+</data>
+```
+
+***
+
+# Commands : 
 
 ## JOIN_GAME
 
@@ -47,13 +69,6 @@ Otherwise :
 [obj_company](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) `<data>` node.
 
 
-#### On Failure
-```XML
-<data>
-  <bad_command>COMPANY_NEW</bad_command>
-</data>
-```
-
 ***
 
 ## COMPANY_RENAME 
@@ -67,14 +82,6 @@ Otherwise :
 #### On Success
 
 [obj_company](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) `<data>` node.
-
-
-#### On Failure
-```XML
-<data>
-  <bad_command>COMPANY_RENAME</bad_command>
-</data>
-```
 
 
 ***
@@ -94,13 +101,6 @@ _see [get command](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Comm
 #### On Success 
 [`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) data 
 
-#### On Failure
-```XML
-<data>
-  <bad_command>COMPANY_GET</bad_command>
-</data>
-```
-
 
 ***
 
@@ -116,13 +116,6 @@ Requests building information from the server.
 
 #### On Success 
 [`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
-
-#### On Failure
-```XML
-<data>
-  <bad_command>GET_BUILDING</bad_command>
-</data>
-```
 
 
 ***
@@ -140,14 +133,6 @@ Requests machine information from the server.
 
 #### On Success 
 [`obj_machine`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_machine) data 
-
-#### On Failure
-```XML
-<data>
-  <bad_command>GET_MACHINE</bad_command>
-</data>
-```
-
 
 
 ***
@@ -170,14 +155,6 @@ Requests company information from the server.
 
 #### On Success 
 [`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
-
-#### On Failure
-```XML
-<data>
-  <bad_command>DBG_BUILDING_NEW</bad_command>
-</data>
-```
-
 
 
 
