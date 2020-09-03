@@ -4,10 +4,10 @@
 * [Command Protocol](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#command-protocol-) 
 
 ### Commands 
-* [COMPANY_NEW](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
+* [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
 
 ### Debug Commands 
-* [DBG_BUILDING_NEW](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
+* [`DBG_BUILDING_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
 
 ***
 
@@ -40,11 +40,9 @@ If a command fails or is malformed then a `<bad_command>` `<data>` node will be 
 #### On Success 
 If the player already has a company created : 
 
-[`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) data
+[`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company)
 
-Otherwise : 
-
-**WIP**
+If the player does not have a company created already, this will return the command [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW)
 
 #### On Failure
 ```XML
