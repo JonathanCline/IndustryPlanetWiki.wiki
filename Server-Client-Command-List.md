@@ -137,7 +137,12 @@ Requests machine information from the server.
 
 ***
 # DEBUG COMMANDS 
-_these only work when used by a server admin_
+
+### Explanation 
+
+Debug commands can only be used when connected to a server as an admin. 
+
+
 *** 
 
 ## DBG_BUILDING_NEW
