@@ -1,7 +1,7 @@
 # TOC 
 
 ### General 
-* [Command Protocol](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#Command-Protocol) 
+* [Command Protocol](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#command-protocol-) 
 
 ### Commands 
 * [COMPANY_NEW](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
