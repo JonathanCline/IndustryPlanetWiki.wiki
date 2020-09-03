@@ -1,3 +1,10 @@
+# TOC 
+
+### Debug Commands 
+* [DBG_BUILDING_NEW](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
+
+***
+
 # Commands : 
 
 *** 
@@ -140,4 +147,37 @@ Requests machine information from the server.
   <bad_command>GET_MACHINE</bad_command>
 </data>
 ```
+
+
+
+***
+# DEBUG COMMANDS 
+_these only work when used by a server admin_
+*** 
+
+## DBG_BUILDING_NEW
+
+Requests company information from the server.
+
+```XML
+<command cmd = "DBG_BUILDING_NEW" >
+  <arg> ~ definition name ~ </arg> 
+  <arg> ~ company ID to give the building to ~ </arg>
+  <arg> ~ tile coordinate X (tile to place building on) ~ </arg>
+  <arg> ~ tile coordinate Y (tile to place building on) ~ </arg>
+</command>
+```
+
+#### On Success 
+[`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
+
+#### On Failure
+```XML
+<data>
+  <bad_command>DBG_BUILDING_NEW</bad_command>
+</data>
+```
+
+
+
 
