@@ -6,5 +6,6 @@ Home for the game-play wiki
 
 ### Game Objects 
 
-* [item](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Item)
+* [buildings](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Buildings)
+* [items](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Game-Items)
 
