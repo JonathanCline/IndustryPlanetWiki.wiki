@@ -103,15 +103,6 @@ How smooth an item is on its surface. Low surface roughness means very smooth.
 
 Range : [0, 255]
 
-***
-## Toughness
-
-Ability to absorb energy and plastically deform without fracturing. 
-
-Range : [0, 255]
-
-
-
 
 
 
