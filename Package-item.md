@@ -30,7 +30,6 @@
 		<ductility></ductility>
 		<freezing_point></freezing_point>
 		<malleability></malleability>
-		<quality></quality>
 		<specific_heat_capacity></specific_heat_capacity>
 		<surface_roughness></surface_roughness>
 		
