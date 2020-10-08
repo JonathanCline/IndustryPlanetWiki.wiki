@@ -54,6 +54,10 @@ item.concept()
 item.register()
 ```
 
+```Lua
+item.lookup(definition_name)
+```
+
 
 ### Item Concept
 
