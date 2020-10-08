@@ -1,7 +1,7 @@
-# The XML 
+# XML API
 
 
-# XML Template
+### XML Template
 
 ```XML
 <item>
@@ -36,5 +36,28 @@
 	</properties>
 
 </item>
+```
+
+# Lua API 
+
+### Functions
+
+```Lua
+item.new()
+```
+
+```Lua
+item.concept()
+```
+
+```Lua
+item.register()
+```
+
+
+### Item Concept
+
+```Lua
+item_concept = { { -- whitelist tags -- }, { -- blacklist tags -- } }
 ```
 
