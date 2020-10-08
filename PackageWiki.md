@@ -14,6 +14,7 @@
 
 * [building](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/building-prototype)
 * [layout](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/layout-prototype)
+* [machine](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/machine-prototype)
 * [texture](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/texture-prototype)
 
 
