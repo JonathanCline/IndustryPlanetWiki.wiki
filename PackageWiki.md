@@ -1,4 +1,4 @@
-# Sub-Wiki Table of Contents 
+# Sub-Wiki Table of Contents  (OLD)
 
 * [`package.xml`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-package-xml)
 * [`buildList.xml`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-buildList) 
@@ -10,7 +10,7 @@
 * [resource](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-resource)
 * [vehicle](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-vehicle)
 
-## Lua Prototypes
+## Sub-Wiki Table of Contents  (NEW)
 
 * [building](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/building-prototype)
 * [layout](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/layout-prototype)
