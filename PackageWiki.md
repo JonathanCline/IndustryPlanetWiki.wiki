@@ -12,9 +12,9 @@
 
 ## Lua Prototypes
 
-* [building](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/lua-building)
-* [layout](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/lua-layout)
-* [texture](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/lua-texture)
+* [building](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/building-prototype)
+* [layout](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/layout-prototype)
+* [texture](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/texture-prototype)
 
 
 *** 
