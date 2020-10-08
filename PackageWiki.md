@@ -2,12 +2,19 @@
 
 * [`package.xml`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-package-xml)
 * [`buildList.xml`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-buildList) 
+
 * [building](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-building)
 * [item](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-item)
 * [machine](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-machine)
 * [recipe](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-recipe)
 * [resource](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-resource)
 * [vehicle](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-vehicle)
+
+## Lua Prototypes
+
+* [building](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/lua-building)
+* [layout](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/lua-layout)
+* [texture](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/lua-texture)
 
 
 *** 
