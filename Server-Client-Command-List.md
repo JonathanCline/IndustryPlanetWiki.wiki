@@ -6,6 +6,9 @@
 ### Commands 
 * [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
 
+### Admin Commands
+* ['ADMN_GAME_NEW'](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#ADMN_GAME_NEW)
+
 ### Debug Commands 
 * [`DBG_BUILDING_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
 
