@@ -7,7 +7,7 @@
 * [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
 
 ### Admin Commands
-* ['ADMN_GAME_NEW'](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#ADMN_GAME_NEW)
+
 
 ### Debug Commands 
 * [`DBG_BUILDING_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
@@ -134,6 +134,19 @@ Requests machine information from the server.
 
 #### On Success 
 [`obj_machine`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_machine) data 
+
+***
+# ADMIN COMMANDS 
+
+### Explanation 
+
+Admin commands can be only be used from an admin enabled account. These commands are different from the DEBUG commands as Admin commands are focused on server/game management rather than debugging and cheats.
+
+*** 
+
+
+
+
 
 
 ***
