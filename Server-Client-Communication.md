@@ -28,7 +28,7 @@ Commands are used to relay user interactions from clients to the server or for t
 Commands are structured as follows : 
 
 ```XML
-<command cmd = " ~ name of the command to call ~ " >
+<command cmd = " ~ name of the command to call ~ " id = " ~ this will be included in a response to this command ~ ">
   <arg> ~ arg 0 value ~ </arg>
   <arg> ~ arg 1 value ~ </arg>
   ...
@@ -36,6 +36,8 @@ Commands are structured as follows :
 ```
 
 The number and required contents of `<arg>` nodes depends on the command being called. Consult the command's documentation for how many `<arg>` nodes to send. `<arg>` node contents are checked for validity (ie. that the text is a number) before being used. Bad inputs will result in a error XML packet returned to sender. See the `<message>` section lower on the page. (TODO: LINK)
+
+The `id` attribute is used to associate one or more responses from the server with a request particular request from the client. This value of this doesn't matter so long as it is an unsigned integer no greater than 16 bits.
 
 Below is an example of a packet containing a simple command : 
 
@@ -87,7 +89,7 @@ Client -> Server
 Server -> Client
 ```XML
 <iplanet from = "11ae-172a-a1b2-2aa1bd21" to = "b251baf-1cca-a2-510bfd21">
-  <data>
+  <data id = ' ~ client determined ID used to associate one or more responses with a request ~ '>
     <building>
       <id>12</id>
       <def>6125</def>
