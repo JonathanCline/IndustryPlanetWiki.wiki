@@ -12,6 +12,8 @@
 ### Debug Commands 
 * [`DBG_BUILDING_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
 
+* [`DBG_COMPANY_SET_BALANCE`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_COMPANY_SET_BALANCE) 
+
 ***
 
 # Command Protocol : 
@@ -174,6 +176,25 @@ Requests company information from the server.
 
 #### On Success 
 [`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
+
+
+*** 
+
+## DBG_COMPANY_SET_BALANCE
+
+Requests company information from the server.
+
+```XML
+<command cmd = "DBG_COMPANY_SET_BALANCE" >
+  <arg> ~ company ID ~ </arg> 
+  <arg> ~ new balance ~ </arg>
+</command>
+```
+
+#### On Success 
+[`obj_company`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_company) data 
+
+
 
 
 
