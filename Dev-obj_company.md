@@ -8,6 +8,11 @@
 * [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_new) 
 * [`COMPANY_RENAME`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#company_rename) 
 
+## Debug Commands : 
+
+* [`DBG_COMPANY_SET_BALANCE`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#dbg_company_set_balance) 
+
+
 
 ***
 
