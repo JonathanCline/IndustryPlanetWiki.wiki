@@ -2,7 +2,7 @@ WIP
 
 ## Definition 
 
-_see [`building_def`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Package-building_def)_
+_see [`building_def`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/building-prototype)_
 
 
 *** 
