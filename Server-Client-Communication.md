@@ -17,6 +17,27 @@ All data must be wrapped within the above structure or else it will be ignored b
 
 Packet contents are processed from top to bottom. Each child of the root node `<iplanet>` must be one of the node types listed on this wiki page. If a node is found that is unrecognized, it will be ignored.
 
+***
+
+## On Join
+
+The following data is expected immediately upon new connection:
+
+```
+<password length + uuid length>:<password>:<uuid>
+```
+
+Here is an example:
+
+```
+31:chicken:b251baf-1cca-a2-510bfd21
+```
+
+The server will close the new connection if the wrong password is provided.
+The UUID provided will then be used to identify this particular client.
+
+
+***
 
 
 
