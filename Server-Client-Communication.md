@@ -24,13 +24,13 @@ Packet contents are processed from top to bottom. Each child of the root node `<
 The following data is expected immediately upon new connection:
 
 ```
-<password length + uuid length>:<password>:<uuid>
+<password>:<uuid>
 ```
 
 Here is an example:
 
 ```
-31:chicken:b251baf-1cca-a2-510bfd21
+chicken:b251baf-1cca-a2-510bfd21
 ```
 
 The server will close the new connection if the wrong password is provided.
