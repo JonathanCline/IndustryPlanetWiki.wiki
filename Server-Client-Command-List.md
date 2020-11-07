@@ -23,9 +23,13 @@
 
 ### Admin Commands
 
+* [`ADMN_KICK_PLAYER`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#ADMN_KICK_PLAYER)
+
 
 ### Debug Commands 
+
 * [`DBG_BUILDING_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
+* [`DBG_MACHINE_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_MACHINE_NEW) 
 
 * [`DBG_COMPANY_SET_BALANCE`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_COMPANY_SET_BALANCE) 
 
