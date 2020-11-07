@@ -1,5 +1,3 @@
-# Command Protocol : 
-
 Commands that are successfully processed will return a data structure or some other piece of information to show that the command was successfully processed. 
 
 If a command fails or is malformed then a `<bad_command>` `<data>` node will be returned. Here is the layout for this structure. 
