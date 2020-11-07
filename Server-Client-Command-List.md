@@ -1,10 +1,17 @@
+[_Command Protocol_](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#command-protocol-) 
+
 # TOC 
 
-### General 
-* [Command Protocol](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#command-protocol-) 
-
 ### Commands 
+
+* [`BUILDING_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#BUILDING_GET)
+
 * [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
+* [`COMPANY_RENAME`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_RENAME)
+* [`COMPANY_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_GET)
+
+* [`MACHINE_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#MACHINE_GET)
+
 
 ### Admin Commands
 
