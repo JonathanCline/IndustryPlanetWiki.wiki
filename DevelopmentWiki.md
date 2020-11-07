@@ -4,6 +4,8 @@
 
 [Game Objects](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-Game-Objects)
 
+[Command Protocol](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Command-Protocol)
+
 [Command List](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List)
 
 *** 
