@@ -12,6 +12,14 @@
 
 * [`MACHINE_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#MACHINE_GET)
 
+* [`MAP_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#MAP_GET)
+
+* [`TILE_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#TILE_GET)
+
+* [`PACKAGES_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#PACKAGES_GET)
+
+* [`PLAYERLIST_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#PLAYERLIST_GET)
+
 
 ### Admin Commands
 
