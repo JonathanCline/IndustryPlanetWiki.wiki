@@ -5,10 +5,11 @@
 ### Commands 
 
 * [`BUILDING_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#BUILDING_GET)
+* ['BUILDING_NEW'](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#BUILDING_NEW)
 
+* [`COMPANY_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_GET)
 * [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
 * [`COMPANY_RENAME`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_RENAME)
-* [`COMPANY_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_GET)
 
 * [`MACHINE_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#MACHINE_GET)
 
@@ -56,6 +57,43 @@ If the player does not have a company created already, this will return the comm
   <bad_command>JOIN_GAME</bad_command>
 </data>
 ```
+
+
+
+***
+
+## BUILDING_GET
+
+Requests building information from the server.
+
+```XML
+<command cmd = "BUILDING_GET" >
+  <arg> ~ building ID ~ </arg>
+</command>
+```
+
+#### On Success 
+[`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
+
+***
+
+## BUILDING_NEW
+
+Attempts to create a new construction site for a building at the provided tile coordinates.
+
+```XML
+<command cmd = "BUILDING_NEW" >
+  <arg> ~ building definition ID ~ </arg>
+  <arg> ~ owning company ID ~ </arg>
+  <arg> ~ tile X ~ </arg>
+  <arg> ~ tile Y ~ </arg>
+</command>
+```
+
+#### On Success 
+[`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
+
+
 
 
 ***
@@ -108,12 +146,12 @@ _see [get command](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Comm
 
 ***
 
-## GET_BUILDING
+## BUILDING_GET
 
 Requests building information from the server.
 
 ```XML
-<command cmd = "GET_BUILDING" >
+<command cmd = "BUILDING_GET" >
   <arg> ~ building ID ~ </arg>
 </command>
 ```
@@ -124,12 +162,12 @@ Requests building information from the server.
 
 ***
 
-## GET_MACHINE
+## MACHINE_GET
 
 Requests machine information from the server.
 
 ```XML
-<command cmd = "GET_MACHINE" >
+<command cmd = "MACHINE_GET" >
   <arg> ~ Building ID ~ </arg>
   <arg> ~ Machine ID ~ </arg>
 </command>
