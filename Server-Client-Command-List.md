@@ -5,7 +5,7 @@
 ### Commands 
 
 * [`BUILDING_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#BUILDING_GET)
-* ['BUILDING_NEW'](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#BUILDING_NEW)
+* [`BUILDING_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#BUILDING_NEW)
 
 * [`COMPANY_GET`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_GET)
 * [`COMPANY_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#COMPANY_NEW) 
@@ -28,9 +28,6 @@
 
 
 ### Debug Commands 
-
-* [`DBG_BUILDING_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_BUILDING_NEW) 
-* [`DBG_MACHINE_NEW`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_MACHINE_NEW) 
 
 * [`DBG_COMPANY_SET_BALANCE`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List#DBG_COMPANY_SET_BALANCE) 
 
@@ -196,26 +193,6 @@ Admin commands can be only be used from an admin enabled account. These commands
 ### Explanation 
 
 Debug commands can only be used when connected to a server as an admin. 
-
-
-*** 
-
-## DBG_BUILDING_NEW
-
-Requests company information from the server.
-
-```XML
-<command cmd = "DBG_BUILDING_NEW" >
-  <arg> ~ definition name ~ </arg> 
-  <arg> ~ company ID to give the building to ~ </arg>
-  <arg> ~ tile coordinate X (tile to place building on) ~ </arg>
-  <arg> ~ tile coordinate Y (tile to place building on) ~ </arg>
-</command>
-```
-
-#### On Success 
-[`obj_building`](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Dev-obj_building) data 
-
 
 *** 
 
