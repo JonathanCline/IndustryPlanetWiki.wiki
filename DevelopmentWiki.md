@@ -8,6 +8,22 @@
 
 [Command List](https://github.com/JonathanCline/IndustryPlanetWiki/wiki/Server-Client-Command-List)
 
+***
+# Dependencies:
+
+* FastNoise
+* freetype2
+* glad
+* glfw
+* glm
+* lodepng
+* lua
+* plfcolony
+* pugixml
+* SDL
+
+
+
 *** 
 
 # Writing Add-ons 
